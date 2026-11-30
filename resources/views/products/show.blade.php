@@ -120,15 +120,15 @@
                 <div class="lg:col-span-7 space-y-5">
                     
                     <!-- Main Image Frame (Crisp Paper Stage) -->
-                    <div class="relative aspect-[4/3] bg-white p-3 border border-[#E5E1D8] shadow-sm">
-                        <div class="w-full h-full overflow-hidden bg-[#F2EFE9] relative">
+                    <div class="relative aspect-square sm:aspect-[4/3] lg:aspect-square bg-white p-3 border border-[#E5E1D8] shadow-sm">
+                        <div class="w-full h-full overflow-hidden bg-white flex items-center justify-center p-4 sm:p-6 relative">
                             <img id="main-product-image" 
                                  src="{{ $product->primary_image }}" 
                                  alt="{{ $product->title }} - Full Engineering Specification" 
-                                 width="1200"
-                                 height="900"
+                                 width="800"
+                                 height="800"
                                  fetchpriority="high"
-                                 class="w-full h-full object-cover object-center transition-opacity duration-200">
+                                 class="w-full h-full max-w-full max-h-full object-contain object-center transition-opacity duration-200">
                         </div>
 
                         <!-- Top Badges on Gallery -->
@@ -159,7 +159,7 @@
                                         aria-label="{{ $product->title }} view {{ $index + 1 }}"
                                         aria-current="{{ $loop->first ? 'true' : 'false' }}"
                                         class="gallery-thumb relative flex-shrink-0 w-20 h-20 p-1 bg-white border transition-colors duration-200 transition-opacity duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FA8231] focus-visible:ring-offset-2 {{ $loop->first ? 'border-[#FA8231] opacity-100' : 'border-[#E5E1D8] opacity-60 hover:opacity-100' }}">
-                                    <img src="{{ $img }}" alt="" width="80" height="80" class="w-full h-full object-cover">
+                                    <img src="{{ $img }}" alt="" width="80" height="80" class="w-full h-full object-contain p-1">
                                 </button>
                             @endforeach
                         </div>

@@ -239,7 +239,7 @@
                         <div class="p-4 flex items-center gap-3.5 hover:bg-paper-muted/50 transition-colors">
                             <img src="{{ $prod->primary_image ?: '/images/placeholder.jpg' }}" 
                                  alt="{{ $prod->title }}" 
-                                 class="w-12 h-12 object-cover rounded border border-paper-border bg-paper-muted shrink-0">
+                                 class="w-12 h-12 object-contain p-0.5 rounded border border-paper-border bg-white shrink-0">
                             <div class="flex-1 min-w-0">
                                 <h3 class="text-xs font-semibold text-ink truncate">{{ $prod->title }}</h3>
                                 <div class="flex items-center gap-2 mt-0.5">

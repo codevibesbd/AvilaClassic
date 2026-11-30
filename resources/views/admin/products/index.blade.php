@@ -103,7 +103,7 @@
                                 <div class="flex items-center gap-3">
                                     <img src="{{ $prod->primary_image ?: '/images/placeholder.jpg' }}" 
                                          alt="{{ $prod->title }}" 
-                                         class="w-12 h-12 object-cover rounded border border-paper-border bg-paper-muted shrink-0">
+                                         class="w-12 h-12 object-contain p-0.5 rounded border border-paper-border bg-white shrink-0">
                                     <div class="min-w-0">
                                         <a href="{{ route('admin.products.edit', $prod) }}" class="font-medium text-ink hover:text-saddle transition-colors block truncate max-w-xs">
                                             {{ $prod->title }}

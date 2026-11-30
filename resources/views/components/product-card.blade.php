@@ -15,13 +15,13 @@
     <a href="{{ route('products.show', $product->slug) }}" 
        tabindex="-1" 
        aria-hidden="true"
-       class="relative block overflow-hidden aspect-[4/3] bg-[#F2EFE9] border-b border-[#E5E1D8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FA8231] focus-visible:ring-inset">
+       class="relative flex items-center justify-center overflow-hidden aspect-square bg-white p-4 sm:p-5 border-b border-[#E5E1D8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FA8231] focus-visible:ring-inset">
         <img src="{{ $product->primary_image }}" 
              alt="{{ $product->title }} - Technical Specification" 
              width="600" 
-             height="450"
+             height="600"
              loading="lazy"
-             class="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-700 ease-out">
+             class="w-full h-full max-w-full max-h-full object-contain object-center group-hover:scale-105 transition-transform duration-500 ease-out">
         
         <!-- Subtle Eco or Material Tag -->
         @if($product->is_sustainable)
