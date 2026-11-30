@@ -22,8 +22,8 @@ class PageController extends Controller
             ['slug' => 'backpacks', 'name' => 'Backpacks & Daypacks', 'count' => Product::where('category', 'backpacks')->count(), 'icon' => 'backpack'],
             ['slug' => 'luggage', 'name' => 'Luggage & Trolleys', 'count' => Product::where('category', 'luggage')->count(), 'icon' => 'luggage'],
             ['slug' => 'duffle', 'name' => 'Duffle & Travel Bags', 'count' => Product::where('category', 'duffle')->count(), 'icon' => 'duffle'],
-            ['slug' => 'briefcases', 'name' => 'Briefcases & Organizers', 'count' => Product::where('category', 'briefcases')->count(), 'icon' => 'briefcase'],
-            ['slug' => 'totes', 'name' => 'Totes & Eco-Shoppers', 'count' => Product::where('category', 'totes')->count(), 'icon' => 'tote'],
+            ['slug' => 'briefcases', 'name' => 'Laptop Bags & Briefcases', 'count' => Product::where('category', 'briefcases')->count(), 'icon' => 'briefcase'],
+            ['slug' => 'totes', 'name' => 'Cooler & Lunch Bags', 'count' => Product::where('category', 'totes')->count(), 'icon' => 'tote'],
             ['slug' => 'accessories', 'name' => 'Lifestyle & Accessories', 'count' => Product::where('category', 'accessories')->count(), 'icon' => 'pouch'],
         ];
 

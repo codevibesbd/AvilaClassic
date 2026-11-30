@@ -38,8 +38,8 @@ class ProductController extends Controller
             'backpacks' => 'Backpacks & Daypacks',
             'luggage' => 'Luggage & Trolleys',
             'duffle' => 'Duffle & Travel Gear',
-            'briefcases' => 'Briefcases & Organizers',
-            'totes' => 'Totes & Eco-Shoppers',
+            'briefcases' => 'Laptop Bags & Briefcases',
+            'totes' => 'Cooler & Lunch Bags',
             'accessories' => 'Lifestyle & Accessories',
         ];
 
@@ -52,8 +52,8 @@ class ProductController extends Controller
             'backpacks' => 'Backpacks & Daypacks',
             'luggage' => 'Luggage & Trolleys',
             'duffle' => 'Duffle & Travel Gear',
-            'briefcases' => 'Briefcases & Organizers',
-            'totes' => 'Totes & Eco-Shoppers',
+            'briefcases' => 'Laptop Bags & Briefcases',
+            'totes' => 'Cooler & Lunch Bags',
             'accessories' => 'Lifestyle & Accessories',
         ];
 
@@ -95,8 +95,8 @@ class ProductController extends Controller
             'backpacks' => 'Backpacks & Daypacks',
             'luggage' => 'Luggage & Trolleys',
             'duffle' => 'Duffle & Travel Gear',
-            'briefcases' => 'Briefcases & Organizers',
-            'totes' => 'Totes & Eco-Shoppers',
+            'briefcases' => 'Laptop Bags & Briefcases',
+            'totes' => 'Cooler & Lunch Bags',
             'accessories' => 'Lifestyle & Accessories',
         ];
 
@@ -175,8 +175,8 @@ class ProductController extends Controller
             'backpacks' => 'Backpacks & Daypacks',
             'luggage' => 'Luggage & Trolleys',
             'duffle' => 'Duffle & Travel Gear',
-            'briefcases' => 'Briefcases & Organizers',
-            'totes' => 'Totes & Eco-Shoppers',
+            'briefcases' => 'Laptop Bags & Briefcases',
+            'totes' => 'Cooler & Lunch Bags',
             'accessories' => 'Lifestyle & Accessories',
         ];
 
@@ -212,8 +212,8 @@ class ProductController extends Controller
             'backpacks' => 'Backpacks & Daypacks',
             'luggage' => 'Luggage & Trolleys',
             'duffle' => 'Duffle & Travel Gear',
-            'briefcases' => 'Briefcases & Organizers',
-            'totes' => 'Totes & Eco-Shoppers',
+            'briefcases' => 'Laptop Bags & Briefcases',
+            'totes' => 'Cooler & Lunch Bags',
             'accessories' => 'Lifestyle & Accessories',
         ];
 

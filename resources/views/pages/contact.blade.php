@@ -98,7 +98,7 @@
                                 US
                             </div>
                             <div>
-                                <h3 class="font-serif text-xl font-bold text-[#141517]">United States Office & Showroom</h3>
+                                <h3 class="font-serif text-xl font-bold text-[#141517]">United States Office </h3>
                                 <span class="text-[11px] font-mono text-[#8A8C93]">Avila Classic Trading Inc.</span>
                             </div>
                         </div>
@@ -124,7 +124,7 @@
                             </div>
 
                             <div>
-                                <strong class="text-[#141517] block mb-0.5">Desk & Showroom Hours:</strong>
+                                <strong class="text-[#141517] block mb-0.5">Office Hours:</strong>
                                 <span>{{ setting('operating_hours', 'Monday – Friday, 9:00 AM – 6:00 PM EST (Appointments available for B2B buyer reviews)') }}</span>
                             </div>
                         </div>

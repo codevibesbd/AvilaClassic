@@ -134,11 +134,11 @@
             <div class="flex items-center gap-2">
                 <span class="w-1.5 h-1.5 rounded-full bg-[#FA8231]" aria-hidden="true"></span>
                 <span class="text-stone-300">
-                    <strong class="text-white font-semibold">{{ setting('corporate_legal_name', 'AVILA CLASSIC TRADING INC.') }}</strong> • {{ setting('announcement_text', 'New York Showroom & Bangladesh Manufacturing') }}
+                    <strong class="text-white font-semibold">{{ setting('corporate_legal_name', 'AVILA CLASSIC TRADING INC.') }}</strong> • {{ setting('announcement_text', 'New York Office & Bangladesh Manufacturing') }}
                 </span>
             </div>
             <div class="flex items-center gap-4 text-stone-400">
-                <span class="text-stone-300 border-l border-stone-700 pl-3">Catalog & Specification Archives (B2B Only)</span>
+                <span class="text-stone-300 border-l border-stone-700 pl-3">Catalog & Specification Archives </span>
                 <span class="hidden md:inline text-stone-600">/</span>
                 <a href="tel:{{ preg_replace('/[^0-9+]/', '', setting('contact_phone', '+16462069437')) }}" class="hidden md:inline hover:text-white transition-colors focus-visible:underline">
                     {{ setting('contact_phone', '+1 (646) 206-9437') }}
@@ -351,7 +351,7 @@
                         </div>
                         <div>
                             <span class="block text-white font-medium text-xs">Bangladesh Manufacturing Complex</span>
-                            <span class="text-[11px]">{{ setting('facility_address', 'Victor Bags Factory Ltd., Plot 14-16, Sector 2, Export Processing Zone, Dhaka, Bangladesh') }}</span>
+                            <span class="text-[11px]">{{ setting('facility_address', 'Vill: Kuttapara, P.O.: Sarail, P.S: Sarail, District: Brahmanbaria – 3430, Bangladesh.') }}</span>
                         </div>
                         <div class="pt-1 text-[11px] space-y-0.5">
                             <div><strong>Direct Telephone:</strong> <a href="tel:{{ preg_replace('/[^0-9+]/', '', setting('contact_phone', '+16462069437')) }}" class="text-stone-300 hover:text-white">{{ setting('contact_phone', '+1 (646) 206-9437') }}</a></div>

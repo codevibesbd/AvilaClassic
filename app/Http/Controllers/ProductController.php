@@ -50,8 +50,8 @@ class ProductController extends Controller
             'backpacks' => ['name' => 'Backpacks & Daypacks', 'count' => Product::where('category', 'backpacks')->count()],
             'luggage' => ['name' => 'Luggage & Trolleys', 'count' => Product::where('category', 'luggage')->count()],
             'duffle' => ['name' => 'Duffle & Travel Gear', 'count' => Product::where('category', 'duffle')->count()],
-            'briefcases' => ['name' => 'Briefcases & Organizers', 'count' => Product::where('category', 'briefcases')->count()],
-            'totes' => ['name' => 'Totes & Eco-Shoppers', 'count' => Product::where('category', 'totes')->count()],
+            'briefcases' => ['name' => 'Laptop Bags & Briefcases', 'count' => Product::where('category', 'briefcases')->count()],
+            'totes' => ['name' => 'Cooler & Lunch Bags', 'count' => Product::where('category', 'totes')->count()],
             'accessories' => ['name' => 'Lifestyle & Accessories', 'count' => Product::where('category', 'accessories')->count()],
         ];
 
