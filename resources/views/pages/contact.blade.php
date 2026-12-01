@@ -125,7 +125,7 @@
 
                             <div>
                                 <strong class="text-[#141517] block mb-0.5">Office Hours:</strong>
-                                <span>{{ setting('operating_hours', 'Monday – Friday, 9:00 AM – 6:00 PM EST (Appointments available for B2B buyer reviews)') }}</span>
+                                <span>{{ setting('operating_hours', 'Monday – Friday, 9:00 AM – 6:00 PM EST (Appointments available )') }}</span>
                             </div>
                         </div>
                     </div>

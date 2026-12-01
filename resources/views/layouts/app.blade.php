@@ -184,7 +184,6 @@
                             (object)['label' => 'Overview', 'url' => route('home'), 'target' => '_self'],
                             (object)['label' => 'Catalog', 'url' => route('products.index'), 'target' => '_self'],
                             (object)['label' => 'Manufacturing', 'url' => route('manufacturing'), 'target' => '_self'],
-                            (object)['label' => 'Sustainability', 'url' => route('sustainability'), 'target' => '_self'],
                             (object)['label' => 'About', 'url' => route('about'), 'target' => '_self'],
                             (object)['label' => 'Contact', 'url' => route('contact'), 'target' => '_self'],
                         ]);
@@ -263,10 +262,10 @@
     <!-- Authentic Industrial Atelier Footer -->
     <footer class="bg-[#111215] text-[#FAF8F5] border-t border-[#282A30] pt-20 pb-14 text-xs">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-8 pb-16 border-b border-[#282A30]">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-16 pb-16 border-b border-[#282A30] items-start">
                 
-                <!-- Col 1: Identity & Statement (4 cols) -->
-                <div class="lg:col-span-4 space-y-5">
+                <!-- Col 1: Identity & Statement (7 cols) -->
+                <div class="lg:col-span-7 space-y-5">
                     <div class="flex items-center gap-3">
                         <div class="w-8 h-8 bg-[#FAF8F5] text-[#141517] flex items-center justify-center font-serif text-base font-bold">
                             AC
@@ -276,7 +275,7 @@
                         </span>
                     </div>
 
-                    <p class="text-stone-400 leading-relaxed text-xs">
+                    <p class="text-stone-400 leading-relaxed text-xs max-w-xl">
                         {{ setting('footer_description', 'Avila Classic Trading Inc. is a New York corporation serving as the U.S. wholesale distribution affiliate of Victor Bags Factory Ltd. Supplying factory-direct luggage, technical backpacks, and private-label travel gear from U.S. stock.') }}
                     </p>
 
@@ -289,74 +288,24 @@
                     </div>
                 </div>
 
-                <!-- Col 2: Navigation Links (2 cols) -->
-                @php
-                    $footerEnt = \App\Models\MenuItem::footerEnterprise()->get();
-                    if ($footerEnt->isEmpty()) {
-                        $footerEnt = collect([
-                            (object)['label' => 'Overview', 'url' => route('home')],
-                            (object)['label' => 'Specification Catalog', 'url' => route('products.index')],
-                            (object)['label' => 'Company Heritage', 'url' => route('about')],
-                            (object)['label' => 'Factory & Assembly Lines', 'url' => route('manufacturing')],
-                            (object)['label' => 'Sustainable Materials', 'url' => route('sustainability')],
-                            (object)['label' => 'Direct Sourcing Desks', 'url' => route('contact')],
-                        ]);
-                    }
-                @endphp
-                <div class="lg:col-span-2 space-y-3">
-                    <h4 class="text-[11px] font-mono uppercase tracking-widest text-[#FA8231]">
-                        Enterprise
-                    </h4>
-                    <ul class="space-y-2 text-stone-400 text-xs">
-                        @foreach($footerEnt as $item)
-                            <li><a href="{{ $item->url }}" class="hover:text-white transition-colors">{{ $item->label }}</a></li>
-                        @endforeach
-                    </ul>
-                </div>
-
-                <!-- Col 3: Product Categories (3 cols) -->
-                @php
-                    $footerDisc = \App\Models\MenuItem::footerDisciplines()->get();
-                    if ($footerDisc->isEmpty()) {
-                        $footerDisc = collect([
-                            (object)['label' => 'Executive & Ballistic Backpacks', 'url' => route('products.index', ['category' => 'backpacks'])],
-                            (object)['label' => 'Polycarbonate & Hybrid Luggage', 'url' => route('products.index', ['category' => 'luggage'])],
-                            (object)['label' => 'Weatherproof Weekenders & Duffels', 'url' => route('products.index', ['category' => 'duffle'])],
-                            (object)['label' => 'Full-Grain Leather Briefcases', 'url' => route('products.index', ['category' => 'briefcases'])],
-                            (object)['label' => 'Canvas & Heavyweight Totes', 'url' => route('products.index', ['category' => 'totes'])],
-                            (object)['label' => 'Technical Pouches & Dopp Kits', 'url' => route('products.index', ['category' => 'accessories'])],
-                        ]);
-                    }
-                @endphp
-                <div class="lg:col-span-3 space-y-3">
-                    <h4 class="text-[11px] font-mono uppercase tracking-widest text-[#FA8231]">
-                        Catalog Disciplines
-                    </h4>
-                    <ul class="space-y-2 text-stone-400 text-xs">
-                        @foreach($footerDisc as $item)
-                            <li><a href="{{ $item->url }}" class="hover:text-white transition-colors">{{ $item->label }}</a></li>
-                        @endforeach
-                    </ul>
-                </div>
-
-                <!-- Col 4: Corporate Presence & Factory Address (3 cols) -->
-                <div class="lg:col-span-3 space-y-4">
+                <!-- Col 2: Corporate Presence & Factory Address (5 cols) -->
+                <div class="lg:col-span-5 lg:border-l lg:border-[#282A30] lg:pl-12 space-y-5">
                     <h4 class="text-[11px] font-mono uppercase tracking-widest text-[#FA8231]">
                         Operating Desks
                     </h4>
-                    <div class="space-y-3 text-stone-400">
-                        <div>
-                            <span class="block text-white font-medium text-xs">New York Office & Showroom</span>
-                            <span class="text-[11px]">{{ setting('showroom_address', '73-05 37th Road, Jackson Heights, NY 11372') }}</span>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-1 gap-4 text-stone-400">
+                        <div class="space-y-1">
+                            <span class="block text-white font-medium text-xs">New York Office</span>
+                            <span class="block text-[11px] leading-relaxed">{{ setting('showroom_address', '73-05 37th Road, Jackson Heights, NY 11372') }}</span>
                         </div>
-                        <div>
+                        <div class="space-y-1">
                             <span class="block text-white font-medium text-xs">Bangladesh Manufacturing Complex</span>
-                            <span class="text-[11px]">{{ setting('facility_address', 'Vill: Kuttapara, P.O.: Sarail, P.S: Sarail, District: Brahmanbaria – 3430, Bangladesh.') }}</span>
+                            <span class="block text-[11px] leading-relaxed">{{ setting('facility_address', 'Vill: Kuttapara, P.O.: Sarail, P.S: Sarail, District: Brahmanbaria – 3430, Bangladesh.') }}</span>
                         </div>
-                        <div class="pt-1 text-[11px] space-y-0.5">
-                            <div><strong>Direct Telephone:</strong> <a href="tel:{{ preg_replace('/[^0-9+]/', '', setting('contact_phone', '+16462069437')) }}" class="text-stone-300 hover:text-white">{{ setting('contact_phone', '+1 (646) 206-9437') }}</a></div>
-                            <div><strong>Sourcing Email:</strong> <a href="mailto:{{ setting('contact_email', 'info@avilaclassic.com') }}" class="text-stone-300 hover:text-white underline">{{ setting('contact_email', 'info@avilaclassic.com') }}</a></div>
-                        </div>
+                    </div>
+                    <div class="pt-3 border-t border-[#282A30]/80 flex flex-wrap gap-x-6 gap-y-1.5 text-[11px]">
+                        <div><strong class="text-stone-300">Direct Telephone:</strong> <a href="tel:{{ preg_replace('/[^0-9+]/', '', setting('contact_phone', '+16462069437')) }}" class="text-stone-300 hover:text-white transition-colors">{{ setting('contact_phone', '+1 (646) 206-9437') }}</a></div>
+                        <div><strong class="text-stone-300">Sourcing Email:</strong> <a href="mailto:{{ setting('contact_email', 'info@avilaclassic.com') }}" class="text-stone-300 hover:text-white underline transition-colors">{{ setting('contact_email', 'info@avilaclassic.com') }}</a></div>
                     </div>
                 </div>
 
