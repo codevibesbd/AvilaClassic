@@ -9,6 +9,13 @@ class MenuItemSeeder extends Seeder
 {
     public function run(): void
     {
+        MenuItem::where('location', 'header')
+            ->where(function ($q) {
+                $q->where('label', 'Sustainability')
+                  ->orWhere('url', '/sustainability');
+            })
+            ->delete();
+
         $items = [
             // Header
             ['location' => 'header', 'label' => 'Overview', 'url' => '/', 'sort_order' => 1, 'is_active' => true],
