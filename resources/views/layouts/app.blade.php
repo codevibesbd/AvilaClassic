@@ -8,7 +8,7 @@
     <!-- Primary SEO Metadata -->
     <title>@yield('title', setting('default_meta_title', 'Avila Classic | U.S. Wholesale Luggage & Backpack Distributor | New York'))</title>
     <meta name="description" content="@yield('meta_description', setting('default_meta_description', 'Avila Classic Trading Inc. is the U.S. wholesale distribution affiliate of Victor Bags Factory Ltd. Factory-direct luggage, backpacks, and private-label travel gear from U.S. stock. 1,100+ employees, 200,000 units/mo capacity, C-TPAT & BSCI certified.'))">
-    <meta name="keywords" content="@yield('meta_keywords', 'Avila Classic Trading Inc, wholesale luggage, factory direct backpacks, private label travel gear, luggage manufacturer Bangladesh, C-TPAT certified bag factory, Victor Bags Factory Ltd, Jackson Heights NY showroom, bulk luggage distributor USA')">
+    <meta name="keywords" content="@yield('meta_keywords', 'Avila Classic Trading Inc, wholesale luggage, factory direct backpacks, private label travel gear, luggage manufacturer Bangladesh, C-TPAT certified bag factory, Victor Bags Factory Ltd, Jackson Heights NY office, bulk luggage distributor USA')">
     <meta name="author" content="Avila Classic Trading Inc.">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <link rel="canonical" href="{{ url()->current() }}">

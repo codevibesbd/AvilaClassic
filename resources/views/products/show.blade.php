@@ -316,7 +316,7 @@
                                 <h4 class="font-serif text-lg font-bold text-white">Inquire About This Blueprint</h4>
                             </div>
                             <p class="text-xs text-stone-400 leading-relaxed">
-                                For private label batch runs, custom fabrication, U.S. stock replenishment, or requesting physical sample review at our Jackson Heights showroom, contact our sourcing desk directly.
+                                For private label batch runs, custom fabrication, U.S. stock replenishment, or requesting physical sample review at our Jackson Heights office, contact our sourcing desk directly.
                             </p>
                             <div class="pt-1 flex flex-col sm:flex-row gap-3 text-xs">
                                 <a href="{{ route('contact') }}" class="px-5 py-3 bg-[#FAF8F5] text-[#141517] font-semibold uppercase tracking-wider text-center hover:bg-[#FA8231] hover:text-white transition-colors">

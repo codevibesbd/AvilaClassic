@@ -31,8 +31,8 @@ class SeoController extends Controller
                 'changefreq' => 'monthly',
                 'image' => [
                     'loc' => asset('images/banner/contact-banner.jpg'),
-                    'title' => 'Avila Classic Trading Inc. Corporate Showroom & Global Sourcing Desk',
-                    'caption' => 'Official showroom and corporate headquarters banner in Jackson Heights, NY.',
+                    'title' => 'Avila Classic Trading Inc. Corporate Office & Global Sourcing Desk',
+                    'caption' => 'Official corporate office and headquarters banner in Jackson Heights, NY.',
                 ],
             ],
         ];
@@ -116,7 +116,7 @@ class SeoController extends Controller
         $md .= "## Enterprise & Corporate Overview\n";
         $md .= "- **Company Name:** Avila Classic Trading Inc. (Avila Classic)\n";
         $md .= "- **Corporate Legal Entity:** New York Domestic Business Corporation (BCL §402, DOS ID: 7784195, EIN: 38-4379519)\n";
-        $md .= "- **U.S. Corporate Office & B2B Showroom:** 37-15 73rd Street, Store L4, Jackson Heights, NY 11372, USA\n";
+        $md .= "- **U.S. Corporate Office:** 37-15 73rd Street, Store L4, Jackson Heights, NY 11372, USA\n";
         $md .= "- **Executive Leadership:** Nazmul Islam, Chief Executive Officer (CEO) & Majority Shareholder (20+ years bag manufacturing and international trade experience; Chairman of Victor Bags Factory Ltd.)\n";
         $md .= "- **Foreign Affiliate & Manufacturer:** Victor Bags Factory Ltd. (Reg. No. CH-13365, TIN: 456760920506)\n";
         $md .= "- **Manufacturing Complex:** Vill: East Kottapara, PO: Sarail, Upazila: Sarail, District: Brahmanbaria – 3430, Bangladesh (1.42 acres owned)\n";
@@ -153,7 +153,7 @@ class SeoController extends Controller
         $md .= '- [Company Heritage]('.url('/about')."): Background on Avila Classic Trading Inc., Victor Bags Factory Ltd., and leadership profile.\n";
         $md .= '- [Manufacturing Capabilities]('.url('/manufacturing')."): 15 production lines, 880 machines, QA testing laboratory, and 5-stage workflow.\n";
         $md .= '- [Sustainability & ESG]('.url('/sustainability')."): ISO 14001, GRS recycled rPET, C-TPAT security, and ethical labor standards.\n";
-        $md .= '- [Contact & Showroom]('.url('/contact')."): Jackson Heights, NY corporate showroom and Bangladesh manufacturing contacts.\n";
+        $md .= '- [Contact & Offices]('.url('/contact')."): Jackson Heights, NY corporate office and Bangladesh manufacturing contacts.\n";
 
         return response($md, 200, [
             'Content-Type' => 'text/markdown; charset=utf-8',
@@ -224,7 +224,7 @@ class SeoController extends Controller
         }
 
         $md .= "## 6. Official Contact Information & Locations\n";
-        $md .= "- **U.S. Corporate Office & Showroom:** Avila Classic Trading Inc., 37-15 73rd Street, Store L4, Jackson Heights, NY 11372, USA\n";
+        $md .= "- **U.S. Corporate Office:** Avila Classic Trading Inc., 37-15 73rd Street, Store L4, Jackson Heights, NY 11372, USA\n";
         $md .= "- **Corporate Telephone:** +1 (646) 206-9437\n";
         $md .= "- **Official Email:** info@avilaclassic.com\n";
         $md .= "- **Bangladesh Factory:** Victor Bags Factory Ltd., Vill: East Kottapara, PO: Sarail, Upazila: Sarail, Brahmanbaria – 3430, Bangladesh\n";

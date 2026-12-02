@@ -68,7 +68,7 @@
                     <label class="block text-xs font-mono uppercase text-ink-muted mb-1">
                         Pill Badge Text
                     </label>
-                    <input type="text" name="hero_badge" value="{{ setting('hero_badge', 'EST. 1994 • NEW YORK SHOWROOM & BANGLADESH FACILITY') }}" required
+                    <input type="text" name="hero_badge" value="{{ setting('hero_badge', 'EST. 1994 • NEW YORK OFFICE & BANGLADESH FACILITY') }}" required
                            class="w-full px-3.5 py-2 bg-paper-muted border border-paper-border rounded text-xs font-mono text-ink">
                 </div>
 
@@ -150,7 +150,7 @@
                     ['label' => 'Monthly Production', 'value' => '200,000+', 'unit' => 'Units', 'description' => 'Factory capacity across Bangladesh production lines.'],
                     ['label' => 'Total Workforce', 'value' => '1,100+', 'unit' => 'Artisans', 'description' => 'Skilled pattern cutters, seamsters, and QC inspectors.'],
                     ['label' => 'Facility Footprint', 'value' => '120,000', 'unit' => 'Sq Ft', 'description' => 'Dedicated manufacturing and bonded warehouse space.'],
-                    ['label' => 'U.S. Showroom Stock', 'value' => '100%', 'unit' => 'Direct', 'description' => 'Sample-ready inventory available at our NY location.'],
+                    ['label' => 'U.S. Stock Inventory', 'value' => '100%', 'unit' => 'Direct', 'description' => 'Sample-ready inventory available at our NY location.'],
                 ];
             @endphp
 

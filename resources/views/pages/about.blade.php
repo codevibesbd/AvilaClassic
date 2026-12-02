@@ -97,7 +97,7 @@
                             Our foreign affiliate, Victor Bags Factory Ltd., operates a 1.42-acre production complex with 15 specialized conveyor lines, 880 machines, and over 1,100 full-time personnel, producing approximately 200,000 units monthly. Victor Bags is a proven supplier to global retail giants including Samsonite, Walmart, Centric Brands, ALDI, LIDL, Intersport, and El Corte Inglés, shipping containers directly to U.S. and worldwide seaports.
                         </p>
                         <p>
-                            Avila Classic solves the primary challenge faced by mid-size U.S. retailers and e-commerce brands who cannot commit to full container orders or manage complex international customs. From our New York B2B showroom in Jackson Heights and licensed 3PL logistics hubs, we supply inventory from U.S. stock at factory-level pricing, lower minimum order quantities, 45-day credit terms, and rapid replenishment. Moreover, goods produced in Bangladesh are 100% exempt from the U.S. Section 301 tariffs (7.5%–25%) that burden Chinese goods, creating a durable pricing advantage.
+                            Avila Classic solves the primary challenge faced by mid-size U.S. retailers and e-commerce brands who cannot commit to full container orders or manage complex international customs. From our New York B2B office in Jackson Heights and licensed 3PL logistics hubs, we supply inventory from U.S. stock at factory-level pricing, lower minimum order quantities, 45-day credit terms, and rapid replenishment. Moreover, goods produced in Bangladesh are 100% exempt from the U.S. Section 301 tariffs (7.5%–25%) that burden Chinese goods, creating a durable pricing advantage.
                         </p>
                     </div>
 
@@ -164,14 +164,14 @@
                         United States Desk • Jackson Heights, Queens, NY
                     </div>
                     <h3 class="font-serif text-2xl font-bold text-[#141517]">
-                        Showroom, Wholesale Distribution & Account Management
+                        Wholesale Distribution & Account Management
                     </h3>
                     <p class="text-xs text-[#5C5E64] leading-relaxed">
-                        Located at 37-15 73rd Street, Store L4, Jackson Heights, NY 11372 (steps from Roosevelt Ave transit and minutes from LGA and JFK), our commercial showroom accommodates B2B line reviews, sample inspection, and private-label negotiations. Bulk inventory is managed through regional 3PL logistics facilities for rapid ground dispatch.
+                        Located at 37-15 73rd Street, Store L4, Jackson Heights, NY 11372 (steps from Roosevelt Ave transit and minutes from LGA and JFK), our commercial office accommodates B2B line reviews, sample inspection, and private-label negotiations. Bulk inventory is managed through regional 3PL logistics facilities for rapid ground dispatch.
                     </p>
                     <ul class="pt-2 space-y-1.5 text-xs text-[#141517] font-medium border-t border-[#F2EFE9]">
                         <li>&mdash; Factory-direct pricing with lower MOQs from U.S. warehouse stock</li>
-                        <li>&mdash; 45-day commercial payment terms for qualified wholesale accounts</li>
+                        <li>&mdash; Multiple-day commercial payment terms for qualified wholesale accounts</li>
                         <li>&mdash; Dedicated account executives and rapid physical sample dispatch</li>
                     </ul>
                 </div>

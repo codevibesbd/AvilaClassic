@@ -22,7 +22,7 @@
         </a>
         <a href="{{ route('admin.settings.index', ['tab' => 'contact']) }}" 
            class="px-4 py-2 border-b-2 rounded-t transition-colors whitespace-nowrap {{ $activeTab === 'contact' ? 'border-saddle text-saddle font-bold bg-white' : 'border-transparent text-ink-muted hover:text-ink' }}">
-            Contact & Showroom
+            Contact & Offices
         </a>
         <a href="{{ route('admin.settings.index', ['tab' => 'header']) }}" 
            class="px-4 py-2 border-b-2 rounded-t transition-colors whitespace-nowrap {{ $activeTab === 'header' ? 'border-saddle text-saddle font-bold bg-white' : 'border-transparent text-ink-muted hover:text-ink' }}">
@@ -106,8 +106,8 @@
         @if($activeTab === 'contact')
             <div class="bg-white rounded-xl border border-paper-border p-6 shadow-xs space-y-5">
                 <div class="border-b border-paper-border pb-3">
-                    <h2 class="font-serif text-lg font-medium text-ink">Contact Points & Showroom Locations</h2>
-                    <p class="text-xs text-ink-muted">Direct telephone lines, corporate emails, Jackson Heights showroom address, and facility identifiers.</p>
+                    <h2 class="font-serif text-lg font-medium text-ink">Contact Points & Office Locations</h2>
+                    <p class="text-xs text-ink-muted">Direct telephone lines, corporate emails, Jackson Heights office address, and facility identifiers.</p>
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -136,7 +136,7 @@
                     </div>
 
                     <div class="sm:col-span-2">
-                        <label class="block text-xs font-mono uppercase text-ink-muted mb-1">New York Showroom Address</label>
+                        <label class="block text-xs font-mono uppercase text-ink-muted mb-1">New York Office Address</label>
                         <input type="text" name="settings[showroom_address]" value="{{ setting('showroom_address', '73-05 37th Road, Jackson Heights, NY 11372') }}"
                                class="w-full px-3.5 py-2 bg-paper-muted border border-paper-border rounded text-xs text-ink">
                     </div>
@@ -220,7 +220,7 @@
                     <div>
                         <label class="block text-xs font-mono uppercase text-ink-muted mb-1">Footer Corporate Mission / Description</label>
                         <textarea name="settings[footer_description]" rows="3"
-                                  class="w-full px-3.5 py-2 bg-paper-muted border border-paper-border rounded text-xs text-ink">{{ setting('footer_description', 'Official U.S. wholesale distributor for Victor Bags Factory Ltd. Operating high-volume manufacturing facilities in Bangladesh with local showroom and bonded stock in New York.') }}</textarea>
+                                  class="w-full px-3.5 py-2 bg-paper-muted border border-paper-border rounded text-xs text-ink">{{ setting('footer_description', 'Official U.S. wholesale distributor for Victor Bags Factory Ltd. Operating high-volume manufacturing facilities in Bangladesh with local office and bonded stock in New York.') }}</textarea>
                     </div>
 
                     <div>

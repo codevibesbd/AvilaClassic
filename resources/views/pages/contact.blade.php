@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Contact Global Sourcing Desks | Avila Classic')
-@section('meta_description', 'Get in touch with Avila Classic Trading Inc. US office and showroom in Jackson Heights, NY and manufacturing complex in Bangladesh. Inquire about wholesale and OEM/ODM supply.')
+@section('meta_description', 'Get in touch with Avila Classic Trading Inc. US corporate office in Jackson Heights, NY and manufacturing complex in Bangladesh. Inquire about wholesale and OEM/ODM supply.')
 @section('og_image', asset('images/banner/contact-banner.jpg'))
 
 @section('schema')
@@ -9,15 +9,15 @@
     $contactSchema = [
         '@context' => 'https://schema.org',
         '@type' => 'ContactPage',
-        'name' => 'Avila Classic Contact & Showroom',
+        'name' => 'Avila Classic Contact & Offices',
         'url' => route('contact'),
-        'description' => 'Contact information for Avila Classic corporate showroom in New York and manufacturing facilities in Bangladesh.',
+        'description' => 'Contact information for Avila Classic corporate office in New York and manufacturing facilities in Bangladesh.',
         'primaryImageOfPage' => [
             '@type' => 'ImageObject',
             'url' => asset('images/banner/contact-banner.jpg'),
             'width' => 1600,
             'height' => 800,
-            'caption' => 'Avila Classic Trading Inc. Corporate Showroom and Global Sourcing Desk Banner',
+            'caption' => 'Avila Classic Trading Inc. Corporate Office and Global Sourcing Desk Banner',
         ],
         'mainEntity' => [
             '@type' => 'Organization',
@@ -55,19 +55,19 @@
                     </span>
                 </div>
                 <h1 class="font-serif text-4xl sm:text-6xl font-medium text-[#141517] tracking-tight leading-[1.1]">
-                    Connect with our directors.
+                    Connect with US
                 </h1>
                 <p class="text-base sm:text-lg text-[#5C5E64] font-light leading-relaxed">
-                    Whether coordinating line reviews at our Jackson Heights showroom, reviewing technical prototypes, or placing wholesale replenishment orders, our team is at your disposal.
+                    Whether coordinating line reviews at our Jackson Heights office, reviewing technical prototypes, or placing wholesale replenishment orders, our team is at your disposal.
                 </p>
             </div>
 
-            <!-- Corporate Showroom & Trade Banner -->
+            <!-- Corporate Office & Trade Banner -->
             <div class="mt-10 lg:mt-12">
                 <div class="p-2 sm:p-3 bg-white border border-[#E5E1D8] shadow-xs">
                     <img src="{{ asset('images/banner/contact-banner.jpg') }}" 
-                         alt="Avila Classic Trading Inc. headquarters and showroom banner at 37-15 73rd Street, Store L4, Jackson Heights, NY 11372"
-                         title="Avila Classic Trading Inc. Corporate Showroom & Global Sourcing Desk"
+                         alt="Avila Classic Trading Inc. headquarters and office banner at 37-15 73rd Street, Store L4, Jackson Heights, NY 11372"
+                         title="Avila Classic Trading Inc. Corporate Office & Global Sourcing Desk"
                          width="1600" 
                          height="800"
                          loading="eager"
@@ -75,7 +75,7 @@
                          decoding="async"
                          class="w-full h-auto aspect-[16/9] sm:aspect-[2/1] object-cover bg-[#FAF8F5]">
                     <div class="mt-2 px-2 py-1 flex flex-col sm:flex-row sm:items-center justify-between text-[11px] font-mono text-[#8A8C93] border-t border-[#E5E1D8] gap-1">
-                        <span>Avila Classic Trading Inc. &bull; Corporate Showroom & Sourcing Desks</span>
+                        <span>Avila Classic Trading Inc. &bull; Corporate Office & Sourcing Desks</span>
                         <span class="text-[#FA8231] font-semibold">37-15 73rd Street, Store L4, Jackson Heights, NY 11372</span>
                     </div>
                 </div>
@@ -91,7 +91,7 @@
                 <!-- Left: Locations & Direct Contacts (5 cols) -->
                 <div class="lg:col-span-5 space-y-6">
                     
-                    <!-- Card 1: US Corporate Office & Showroom -->
+                    <!-- Card 1: US Corporate Office -->
                     <div class="p-8 bg-[#FAF8F5] border border-[#E5E1D8] space-y-4">
                         <div class="flex items-center gap-3">
                             <div class="w-8 h-8 border border-[#141517] bg-[#141517] text-white flex items-center justify-center font-mono text-xs font-bold">
@@ -145,7 +145,7 @@
                         <div class="space-y-3 text-xs text-[#5C5E64] border-t border-[#E5E1D8] pt-4">
                             <div>
                                 <strong class="text-[#141517] block mb-0.5">Factory Location:</strong>
-                                <span>Vill: East Kottapara, PO: Sarail, Upazila: Sarail<br>District: Brahmanbaria – 3430, Bangladesh</span>
+                                <span>Vill: East Kuttapara , PO: Sarail, Upazila: Sarail<br>District: Brahmanbaria – 3430, Bangladesh</span>
                             </div>
 
                             <div>
@@ -289,7 +289,7 @@
                 <div class="p-6 bg-white border border-[#E5E1D8] space-y-1.5">
                     <h3 class="font-serif text-lg font-bold text-[#141517]">What is your prototype and sampling lead time?</h3>
                     <p class="leading-relaxed">
-                        With in-house sample development facilities in Bangladesh (24 machines, 28 specialized staff) and Quanzhou, China, physical counter-samples using stock fabrics are constructed in 7 to 10 days. Prototypes can be inspected in person at our Jackson Heights showroom or shipped via express courier directly to your office.
+                        With in-house sample development facilities in Bangladesh (24 machines, 28 specialized staff) and Quanzhou, China, physical counter-samples using stock fabrics are constructed in 7 to 10 days. Prototypes can be inspected in person at our Jackson Heights office or shipped via express courier directly to your office.
                     </p>
                 </div>
 

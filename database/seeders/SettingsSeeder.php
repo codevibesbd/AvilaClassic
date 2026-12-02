@@ -31,7 +31,7 @@ class SettingsSeeder extends Seeder
 
             // Header & Announcement
             ['key' => 'announcement_enabled', 'value' => '1', 'group' => 'header', 'type' => 'boolean'],
-            ['key' => 'announcement_text', 'value' => 'AVILA CLASSIC TRADING INC. • New York Showroom & Bangladesh Manufacturing', 'group' => 'header', 'type' => 'string'],
+            ['key' => 'announcement_text', 'value' => 'AVILA CLASSIC TRADING INC. • New York Office & Bangladesh Manufacturing', 'group' => 'header', 'type' => 'string'],
             ['key' => 'announcement_badge', 'value' => 'Catalog & Specification Archives (B2B Only)', 'group' => 'header', 'type' => 'string'],
             ['key' => 'header_cta_label', 'value' => 'Direct Inquiries', 'group' => 'header', 'type' => 'string'],
             ['key' => 'header_cta_url', 'value' => '/contact', 'group' => 'header', 'type' => 'string'],

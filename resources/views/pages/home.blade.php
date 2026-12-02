@@ -267,10 +267,10 @@
                 <div>
                     <div class="p-3 border border-[#282A30] bg-[#18191D]">
                         <div class="aspect-[4/3] overflow-hidden bg-[#282A30]">
-                            <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80" 
-                                 alt="Factory floor quality assurance at Victor Bags Factory Ltd." 
-                                 width="1200" 
-                                 height="900" 
+                            <img src="{{ asset('images/factory/victor-bags-factory.jpg') }}" 
+                                 alt="Victor Bags Factory Ltd. manufacturing complex in Sarail, Brahmanbaria, Bangladesh" 
+                                 width="1024" 
+                                 height="633" 
                                  loading="lazy" 
                                  class="w-full h-full object-cover">
                         </div>
@@ -383,7 +383,7 @@
                                 Speak with Our Sourcing Directors
                             </h3>
                             <p class="text-xs text-[#5C5E64] leading-relaxed">
-                                Whether you are an established retail chain seeking supply chain diversification or an e-commerce brand developing private-label collections, our New York showroom and factory desks are at your service.
+                                Whether you are an established retail chain seeking supply chain diversification or an e-commerce brand developing private-label collections, our New York office and factory desks are at your service.
                             </p>
                         </div>
 
